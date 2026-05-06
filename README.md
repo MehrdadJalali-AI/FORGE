@@ -1,5 +1,7 @@
 # FORGE: Frugal GraphRAG for Auditable Metal-Organic Framework Hypothesis Prioritization
-
+<p align="center">
+  <img src="FORGE.jpg" alt="FORGE: Frugal GraphRAG for Auditable MOF Hypothesis Prioritization" width="600" height="600">
+</p>
 FORGE is a reproducible GraphRAG pipeline for descriptor-aware, provenance-grounded MOF hypothesis prioritization.
 
 ## Repository Structure

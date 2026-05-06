@@ -1,0 +1,11 @@
+rank,filename,MOF_name,primary_metal,PLD_class,PLD,has_OMS_bool,semantic_score,graph_score,combined_score
+1,AFEKAX_clean,AFEKAX,Cu,large-pore,6.994,True,0.967,0.0,0.87
+2,ONIXOZ_clean,ONIXOZ,Cu,large-pore,9.191,True,0.966,0.0,0.87
+3,FASVIH_clean,FASVIH,Cu,large-pore,6.766,True,0.966,0.0,0.87
+4,AFOYIE_clean,AFOYIE,Cu,large-pore,8.619,True,0.966,0.0,0.87
+5,COTYIV_clean,COTYIV,Cu,large-pore,7.842,True,0.966,0.0,0.87
+6,PETWES_clean,PETWES,Cu,large-pore,7.284,True,0.966,0.0,0.869
+7,YOLGUB_clean,YOLGUB,Cu,large-pore,5.903,True,0.965,0.0,0.869
+8,CETHEQ_clean,CETHEQ,Cu,large-pore,7.35,True,0.965,0.0,0.869
+9,EMUBOF_clean,EMUBOF,Cu,large-pore,6.638,True,0.965,0.0,0.869
+10,ASIQEA_clean,ASIQEA,Cu,large-pore,6.257,True,0.965,0.0,0.869

@@ -1,0 +1,7 @@
+Method,P@10,nDCG@10,Hit@10,Latency_s
+constrained_hybrid_minilm_lambda_0.9,0.622,0.647,0.889,2.358
+constrained_hybrid_minilm_lambda_0.7,0.6,0.616,0.889,2.379
+hybrid_minilm_lambda_0.9,0.433,0.45,0.667,2.616
+hybrid_minilm_lambda_0.7,0.456,0.427,0.667,2.537
+hybrid_minilm_lambda_0.3,0.278,0.239,0.556,2.624
+hybrid_minilm_lambda_0.5,0.244,0.211,0.556,2.592

@@ -1,0 +1,1 @@
+No external adsorption labels are included by default. Claims are limited to retrieval and descriptor-relevance evaluation.

@@ -1,0 +1,210 @@
+{
+  "query": "your question here",
+  "semantic_backend": "faiss",
+  "top_k": 8,
+  "neighbors_per_seed": 3,
+  "semantic_hits": [
+    {
+      "filename": "HUCWUZ_clean",
+      "MOF_name": "HUCWUZ",
+      "score": 0.11391334235668182,
+      "PLD_class": "small-pore",
+      "primary_metal": "Eu",
+      "node_description": "MOF identifier: HUCWUZ. Metal nodes: Eu. Pore-limiting diameter: 3.6531 Angstrom (small-pore). Largest cavity diameter: 6.73347 Angstrom. Accessible void fraction: 0.5568. Open metal sites: no open metal sites."
+    },
+    {
+      "filename": "BUNLAZ_clean",
+      "MOF_name": "BUNLAZ",
+      "score": 0.11160367727279663,
+      "PLD_class": "large-pore",
+      "primary_metal": "Zr",
+      "node_description": "MOF identifier: BUNLAZ. Metal nodes: Zr. Pore-limiting diameter: 36.09316 Angstrom (large-pore). Largest cavity diameter: 38.39638 Angstrom. Accessible void fraction: 0.8776. Open metal sites: with open metal sites."
+    },
+    {
+      "filename": "SABWUQ_clean",
+      "MOF_name": "SABWUQ",
+      "score": 0.11131474375724792,
+      "PLD_class": "small-pore",
+      "primary_metal": "Dy",
+      "node_description": "MOF identifier: SABWUQ. Metal nodes: Dy,Cu. Pore-limiting diameter: 2.95916 Angstrom (small-pore). Largest cavity diameter: 4.45229 Angstrom. Accessible void fraction: 0.431. Open metal sites: with open metal sites."
+    },
+    {
+      "filename": "HUZLIY_clean",
+      "MOF_name": "HUZLIY",
+      "score": 0.11110634356737137,
+      "PLD_class": "small-pore",
+      "primary_metal": "In",
+      "node_description": "MOF identifier: HUZLIY. Metal nodes: In. Pore-limiting diameter: 3.32571 Angstrom (small-pore). Largest cavity diameter: 5.13042 Angstrom. Accessible void fraction: 0.4596. Open metal sites: no open metal sites."
+    },
+    {
+      "filename": "WENLAE_manual",
+      "MOF_name": "WENLAE_manual",
+      "score": 0.10930970311164856,
+      "PLD_class": "medium-pore",
+      "primary_metal": "Dy",
+      "node_description": "MOF identifier: WENLAE_manual. Metal nodes: Dy. Pore-limiting diameter: 5.78969 Angstrom (medium-pore). Largest cavity diameter: 7.43383 Angstrom. Accessible void fraction: 0.4384. Open metal sites: with open metal sites."
+    },
+    {
+      "filename": "DOGMET_clean",
+      "MOF_name": "DOGMET",
+      "score": 0.10892607271671295,
+      "PLD_class": "small-pore",
+      "primary_metal": "Cu",
+      "node_description": "MOF identifier: DOGMET. Metal nodes: Cu,Gd. Pore-limiting diameter: 3.50509 Angstrom (small-pore). Largest cavity diameter: 4.99101 Angstrom. Accessible void fraction: 0.4322. Open metal sites: no open metal sites."
+    },
+    {
+      "filename": "VUGYAZ_clean",
+      "MOF_name": "VUGYAZ",
+      "score": 0.10759595036506653,
+      "PLD_class": "large-pore",
+      "primary_metal": "Dy",
+      "node_description": "MOF identifier: VUGYAZ. Metal nodes: Dy. Pore-limiting diameter: 6.40337 Angstrom (large-pore). Largest cavity diameter: 7.90027 Angstrom. Accessible void fraction: 0.5642. Open metal sites: no open metal sites."
+    },
+    {
+      "filename": "HUNFON_clean",
+      "MOF_name": "HUNFON",
+      "score": 0.10751061886548996,
+      "PLD_class": "small-pore",
+      "primary_metal": "Zn",
+      "node_description": "MOF identifier: HUNFON. Metal nodes: Zn,V. Pore-limiting diameter: 2.61591 Angstrom (small-pore). Largest cavity diameter: 3.70002 Angstrom. Accessible void fraction: 0.4134. Open metal sites: with open metal sites."
+    }
+  ],
+  "graph_neighbors": {
+    "HUCWUZ_clean": [
+      {
+        "filename": "HUFMUS_clean",
+        "mof_name": "HUFMUS",
+        "score": 0.9585404396057129
+      },
+      {
+        "filename": "HUZFOY_charged",
+        "mof_name": "HUZFOY",
+        "score": 0.9556046724319458
+      },
+      {
+        "filename": "HUDWUA_clean",
+        "mof_name": "HUDWUA",
+        "score": 0.9555680751800537
+      }
+    ],
+    "BUNLAZ_clean": [
+      {
+        "filename": "PUZLAZ_clean",
+        "mof_name": "PUZLAZ",
+        "score": 0.9075085520744324
+      },
+      {
+        "filename": "FAYQAZ_clean",
+        "mof_name": "FAYQAZ",
+        "score": 0.9074040651321411
+      },
+      {
+        "filename": "HUZXEH_clean",
+        "mof_name": "HUZXEH",
+        "score": 0.9064453840255737
+      }
+    ],
+    "SABWUQ_clean": [
+      {
+        "filename": "SAQSOU_clean",
+        "mof_name": "SAQSOU",
+        "score": 0.9449825286865234
+      },
+      {
+        "filename": "SAJLOH_clean",
+        "mof_name": "SAJLOH",
+        "score": 0.9407639503479004
+      },
+      {
+        "filename": "NOBWUY_clean",
+        "mof_name": "NOBWUY",
+        "score": 0.9366132020950317
+      }
+    ],
+    "HUZLIY_clean": [
+      {
+        "filename": "HUZFOY_charged",
+        "mof_name": "HUZFOY",
+        "score": 0.9889442920684814
+      },
+      {
+        "filename": "HUZFIS_charged",
+        "mof_name": "HUZFIS",
+        "score": 0.9780033826828003
+      },
+      {
+        "filename": "HUZYIM_clean",
+        "mof_name": "HUZYIM",
+        "score": 0.973129153251648
+      }
+    ],
+    "WENLAE_manual": [
+      {
+        "filename": "WENLEI_clean",
+        "mof_name": "WENLEI",
+        "score": 0.9565423727035522
+      },
+      {
+        "filename": "WENKIL_manual",
+        "mof_name": "WENKIL_manual",
+        "score": 0.9453009963035583
+      },
+      {
+        "filename": "WENKUX_manual",
+        "mof_name": "WENKUX_manual",
+        "score": 0.9438090920448303
+      }
+    ],
+    "DOGMET_clean": [
+      {
+        "filename": "PETWES_clean",
+        "mof_name": "PETWES",
+        "score": 0.9415972828865051
+      },
+      {
+        "filename": "PETWOC_clean",
+        "mof_name": "PETWOC",
+        "score": 0.9259817004203796
+      },
+      {
+        "filename": "PUPHUE_clean",
+        "mof_name": "PUPHUE",
+        "score": 0.9242501258850098
+      }
+    ],
+    "VUGYAZ_clean": [
+      {
+        "filename": "VUGYIH_clean",
+        "mof_name": "VUGYIH",
+        "score": 0.967393696308136
+      },
+      {
+        "filename": "VUHNET_clean",
+        "mof_name": "VUHNET",
+        "score": 0.9446747899055481
+      },
+      {
+        "filename": "VUGYED_clean",
+        "mof_name": "VUGYED",
+        "score": 0.9419118762016296
+      }
+    ],
+    "HUNFON_clean": [
+      {
+        "filename": "HUNFIH_clean",
+        "mof_name": "HUNFIH",
+        "score": 0.9504596590995789
+      },
+      {
+        "filename": "HUZSUR_clean",
+        "mof_name": "HUZSUR",
+        "score": 0.9489617347717285
+      },
+      {
+        "filename": "HUQHEI_clean",
+        "mof_name": "HUQHEI",
+        "score": 0.9484094381332397
+      }
+    ]
+  }
+}

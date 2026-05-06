@@ -1,0 +1,7 @@
+{
+  "model": "all-MiniLM-L6-v2",
+  "dim": 384,
+  "n_vectors": 12020,
+  "input": "2019-ASR_with_names.csv",
+  "created": "2026-05-05 07:57:17"
+}

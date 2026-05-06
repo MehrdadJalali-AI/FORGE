@@ -1,0 +1,2 @@
+n_nodes,n_edges,density,mean_degree,connected_components,largest_component_fraction,average_clustering,backend,top_k,construction_time_seconds,edge_overlap_with_exact,community_method,modularity
+12020,104746,0.001,17.429,6,0.995,0.618,hnsw,10,0.393,0.828,louvain,0.942

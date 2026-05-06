@@ -1,0 +1,12 @@
+digraph Pipeline {
+  rankdir=LR;
+  node [shape=box, style=rounded];
+  L1 [label="Layer 1: Data + Curation"];
+  L2 [label="Layer 2: Embeddings"];
+  L3 [label="Layer 3: Sparse Graph + Exact Audit"];
+  L4 [label="Layer 4: Retrieval Baselines"];
+  L5 [label="Layer 5: Constrained Case Study"];
+  L6 [label="Layer 6: Evidence-Checked Reasoning"];
+  L7 [label="Layer 7: Outputs"];
+  L1 -> L2 -> L3 -> L4 -> L5 -> L6 -> L7;
+}

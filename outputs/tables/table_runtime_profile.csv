@@ -1,0 +1,5 @@
+Stage,Runtime_s
+embedding_minilm,24.002
+embedding_matbert,12.722
+graph_build,0.393
+benchmark_mean_query,1.826

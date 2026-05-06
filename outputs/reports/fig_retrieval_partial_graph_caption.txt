@@ -1,0 +1,1 @@
+Local retrieval subgraph for the constrained Cu/large-pore/OMS query. Diamond node: query; green nodes: final constrained recommendations; gray nodes: graph-neighbor evidence. Edges visualize semantic/query and neighbor-support relations in the local evidence bundle.

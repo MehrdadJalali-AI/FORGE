@@ -1,0 +1,6 @@
+{
+  "timestamp": "2026-05-05T20:04:32.525406Z",
+  "config": "config.yaml",
+  "run_matbert": false,
+  "skip_neo4j": true
+}

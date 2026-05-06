@@ -1,0 +1,79 @@
+{
+  "query": "Find copper-based MOFs with large pores and open metal sites suitable for CO2 capture screening",
+  "recommendations": [
+    {
+      "rank": 1,
+      "filename": "AFEKAX_clean",
+      "MOF_name": "AFEKAX",
+      "rationale": "Candidate appears promising for descriptor consistency screening: PLD=6.99421, class=large-pore, metal=Cu, OMS=True",
+      "evidence_used": [
+        "PLD",
+        "PLD_class",
+        "primary_metal",
+        "has_OMS_bool",
+        "graph_neighbors"
+      ],
+      "uncertainty": "Requires further follow-up validation."
+    },
+    {
+      "rank": 2,
+      "filename": "ONIXOZ_clean",
+      "MOF_name": "ONIXOZ",
+      "rationale": "Candidate appears promising for descriptor consistency screening: PLD=9.1911, class=large-pore, metal=Cu, OMS=True",
+      "evidence_used": [
+        "PLD",
+        "PLD_class",
+        "primary_metal",
+        "has_OMS_bool",
+        "graph_neighbors"
+      ],
+      "uncertainty": "Requires further follow-up validation."
+    },
+    {
+      "rank": 3,
+      "filename": "FASVIH_clean",
+      "MOF_name": "FASVIH",
+      "rationale": "Candidate appears promising for descriptor consistency screening: PLD=6.76595, class=large-pore, metal=Cu, OMS=True",
+      "evidence_used": [
+        "PLD",
+        "PLD_class",
+        "primary_metal",
+        "has_OMS_bool",
+        "graph_neighbors"
+      ],
+      "uncertainty": "Requires further follow-up validation."
+    },
+    {
+      "rank": 4,
+      "filename": "AFOYIE_clean",
+      "MOF_name": "AFOYIE",
+      "rationale": "Candidate appears promising for descriptor consistency screening: PLD=8.61929, class=large-pore, metal=Cu, OMS=True",
+      "evidence_used": [
+        "PLD",
+        "PLD_class",
+        "primary_metal",
+        "has_OMS_bool",
+        "graph_neighbors"
+      ],
+      "uncertainty": "Requires further follow-up validation."
+    },
+    {
+      "rank": 5,
+      "filename": "COTYIV_clean",
+      "MOF_name": "COTYIV",
+      "rationale": "Candidate appears promising for descriptor consistency screening: PLD=7.84231, class=large-pore, metal=Cu, OMS=True",
+      "evidence_used": [
+        "PLD",
+        "PLD_class",
+        "primary_metal",
+        "has_OMS_bool",
+        "graph_neighbors"
+      ],
+      "uncertainty": "Requires further follow-up validation."
+    }
+  ],
+  "global_uncertainty": "Raw output may contain unsupported scientific claims.",
+  "evidence_limitations": [
+    "Descriptor-level evidence only."
+  ]
+}

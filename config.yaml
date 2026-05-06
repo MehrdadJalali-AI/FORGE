@@ -1,0 +1,53 @@
+paths:
+  raw_data: "data/raw/2019-ASR.csv"
+  processed_data: "data/processed/"
+  outputs: "outputs/"
+  figures: "outputs/figures/"
+  reports: "outputs/reports/"
+  manuscript_figures: "manuscript/figures/"
+  manuscript_tables: "manuscript/tables/"
+  neo4j_exports: "outputs/neo4j_exports/"
+  raw_csv: "data/raw/2019-ASR.csv"
+  enriched_csv: "data/processed/2019-ASR_with_names.csv"
+  nodes_csv: "outputs/data/mof_graphrag_nodes.csv"
+  embeddings_dir: "outputs/embeddings"
+  graph_dir: "outputs/graph"
+  benchmark_dir: "outputs/benchmarks"
+  figures_dir: "outputs/figures"
+  tables_dir: "outputs/tables"
+  reports_dir: "outputs/reports"
+
+embedding:
+  default_model: "minilm"
+  models_to_run: ["minilm", "matbert"]
+  batch_size: 64
+  normalize: true
+
+graph:
+  top_k: 10
+  backend: "hnsw"
+  exact_backend_for_audit: true
+  hnsw_m: 32
+  hnsw_ef_construction: 80
+  hnsw_ef_search: 64
+
+retrieval:
+  top_k: 20
+  neighbors_per_seed: 5
+  lambdas: [0.0, 0.3, 0.5, 0.7, 0.9, 1.0]
+
+benchmark:
+  k_values: [5, 10, 20]
+  seed: 42
+
+neo4j:
+  enabled: false
+  uri: "bolt://localhost:7687"
+  user: "neo4j"
+  password: "mofproject"
+  database: "neo4j"
+
+llm:
+  enabled: false
+  mode: "local"
+  temperature: 0

@@ -1,0 +1,104 @@
+{
+  "query": "Find copper-based MOFs with large pores and open metal sites suitable for CO2 capture screening",
+  "recommendations": [
+    {
+      "rank": 1,
+      "filename": "YAGHAS_clean",
+      "MOF_name": "YAGHAS",
+      "rationale": "Matched descriptors: PLD=6.21846, PLD_class=large-pore, primary_metal=Pb, has_OMS_bool=True",
+      "evidence_used": [
+        "PLD",
+        "PLD_class",
+        "primary_metal",
+        "has_OMS_bool",
+        "graph_neighbors"
+      ],
+      "uncertainty": "Descriptor relevance does not imply measured adsorption performance.",
+      "do_not_claim": [
+        "adsorption capacity",
+        "synthesis stability",
+        "experimental validation"
+      ]
+    },
+    {
+      "rank": 2,
+      "filename": "JUCXEK_clean",
+      "MOF_name": "JUCXEK",
+      "rationale": "Matched descriptors: PLD=6.25925, PLD_class=large-pore, primary_metal=Np, has_OMS_bool=True",
+      "evidence_used": [
+        "PLD",
+        "PLD_class",
+        "primary_metal",
+        "has_OMS_bool",
+        "graph_neighbors"
+      ],
+      "uncertainty": "Descriptor relevance does not imply measured adsorption performance.",
+      "do_not_claim": [
+        "adsorption capacity",
+        "synthesis stability",
+        "experimental validation"
+      ]
+    },
+    {
+      "rank": 3,
+      "filename": "YORSOP_clean",
+      "MOF_name": "YORSOP",
+      "rationale": "Matched descriptors: PLD=6.3157, PLD_class=large-pore, primary_metal=Mo, has_OMS_bool=True",
+      "evidence_used": [
+        "PLD",
+        "PLD_class",
+        "primary_metal",
+        "has_OMS_bool",
+        "graph_neighbors"
+      ],
+      "uncertainty": "Descriptor relevance does not imply measured adsorption performance.",
+      "do_not_claim": [
+        "adsorption capacity",
+        "synthesis stability",
+        "experimental validation"
+      ]
+    },
+    {
+      "rank": 4,
+      "filename": "TERFUT_clean",
+      "MOF_name": "TERFUT",
+      "rationale": "Matched descriptors: PLD=6.58905, PLD_class=large-pore, primary_metal=Rh, has_OMS_bool=True",
+      "evidence_used": [
+        "PLD",
+        "PLD_class",
+        "primary_metal",
+        "has_OMS_bool",
+        "graph_neighbors"
+      ],
+      "uncertainty": "Descriptor relevance does not imply measured adsorption performance.",
+      "do_not_claim": [
+        "adsorption capacity",
+        "synthesis stability",
+        "experimental validation"
+      ]
+    },
+    {
+      "rank": 5,
+      "filename": "ZARLIP_clean",
+      "MOF_name": "ZARLIP",
+      "rationale": "Matched descriptors: PLD=7.66595, PLD_class=large-pore, primary_metal=Zn, has_OMS_bool=True",
+      "evidence_used": [
+        "PLD",
+        "PLD_class",
+        "primary_metal",
+        "has_OMS_bool",
+        "graph_neighbors"
+      ],
+      "uncertainty": "Descriptor relevance does not imply measured adsorption performance.",
+      "do_not_claim": [
+        "adsorption capacity",
+        "synthesis stability",
+        "experimental validation"
+      ]
+    }
+  ],
+  "global_uncertainty": "No external adsorption/synthesis labels are used in local mode.",
+  "evidence_limitations": [
+    "Retrieved evidence is structural/descriptor metadata only."
+  ]
+}

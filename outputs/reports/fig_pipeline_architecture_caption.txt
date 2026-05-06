@@ -1,0 +1,1 @@
+Overview of Frugal GraphRAG from CoRE MOF curation and controlled node-text generation to sparse graph construction, retrieval benchmarking, constrained hybrid recommendation, and evidence-checked reasoning. Dashed/optional modules are represented as extensible branches in scripts (e.g., domain encoders and API reasoning backends).

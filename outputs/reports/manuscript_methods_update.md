@@ -1,0 +1,1 @@
+Methods updated to use config-driven enrichment, model-specific embeddings, sparse kNN graph construction (HNSW + exact audit), and descriptor-relevance retrieval benchmarks.

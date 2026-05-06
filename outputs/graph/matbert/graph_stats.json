@@ -1,0 +1,19 @@
+{
+  "n_nodes": 12020,
+  "n_edges": 105869,
+  "possible_edges": 72234190,
+  "density": 0.0014656355944463418,
+  "mean_degree": 17.615474209650582,
+  "median_degree": 10.0,
+  "min_degree": 10,
+  "max_degree": 503,
+  "connected_components": 8,
+  "largest_component_fraction": 0.9910981697171382,
+  "average_clustering": 0.718780705200425,
+  "backend": "hnsw",
+  "top_k": 10,
+  "construction_time_seconds": 0.6874170303344727,
+  "edge_overlap_with_exact": 0.7270910120278686,
+  "community_method": "louvain",
+  "modularity": 0.9301559658380368
+}

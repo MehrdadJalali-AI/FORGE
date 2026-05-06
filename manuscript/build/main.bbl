@@ -1,0 +1,100 @@
+\begin{thebibliography}{10}
+\expandafter\ifx\csname url\endcsname\relax
+  \def\url#1{\texttt{#1}}\fi
+\expandafter\ifx\csname urlprefix\endcsname\relax\def\urlprefix{URL }\fi
+\expandafter\ifx\csname href\endcsname\relax
+  \def\href#1#2{#2} \def\path#1{#1}\fi
+
+\bibitem{jablonka2024}
+K.~M. Jablonka, et~al., The role of foundation models in chemistry and
+  materials science, Nature Machine Intelligence (2024).
+
+\bibitem{chung2019}
+Y.~G. Chung, et~al., Computation-ready, experimental metal--organic frameworks:
+  A tool to enable high-throughput screening of nanoporous crystals, Journal of
+  Chemical Engineering Data 64~(12) (2019) 5985--5998.
+\newblock \href {https://doi.org/10.1021/acs.jced.9b00835}
+  {\path{doi:10.1021/acs.jced.9b00835}}.
+
+\bibitem{moghadam2017}
+P.~Z. Moghadam, et~al., Development of a cambridge structural database subset:
+  A collection of metal--organic frameworks for past, present, and future,
+  Chemistry of Materials 29~(7) (2017) 2618--2625.
+\newblock \href {https://doi.org/10.1021/acs.chemmater.7b00441}
+  {\path{doi:10.1021/acs.chemmater.7b00441}}.
+
+\bibitem{jablonka2020}
+K.~M. Jablonka, D.~Ongari, S.~M. Moosavi, B.~Smit, Big-data science in porous
+  materials: Materials genomics and machine learning, Chemical Reviews 120~(16)
+  (2020) 8066--8129.
+\newblock \href {https://doi.org/10.1021/acs.chemrev.0c00004}
+  {\path{doi:10.1021/acs.chemrev.0c00004}}.
+
+\bibitem{xie2018cgcnn}
+T.~Xie, J.~C. Grossman, Crystal graph convolutional neural networks for an
+  accurate and interpretable prediction of material properties, Physical Review
+  Letters 120 (2018) 145301.
+\newblock \href {https://doi.org/10.1103/PhysRevLett.120.145301}
+  {\path{doi:10.1103/PhysRevLett.120.145301}}.
+
+\bibitem{chen2019megnet}
+C.~Chen, W.~Ye, Y.~Zuo, C.~Zheng, S.~P. Ong, Graph networks as a universal
+  machine learning framework for molecules and crystals, Chemistry of Materials
+  31~(9) (2019) 3564--3572.
+\newblock \href {https://doi.org/10.1021/acs.chemmater.9b01294}
+  {\path{doi:10.1021/acs.chemmater.9b01294}}.
+
+\bibitem{lewis2020}
+P.~Lewis, E.~Perez, A.~Piktus, et~al., Retrieval-augmented generation for
+  knowledge-intensive nlp tasks, in: Advances in Neural Information Processing
+  Systems, 2020.
+
+\bibitem{edge2024}
+D.~Edge, et~al., From local to global: A graphrag approach to query-focused
+  summarization, arXiv preprint arXiv:2404.16130 (2024).
+
+\bibitem{jalali2023mofgalaxy}
+M.~Jalali, A.~D.~D. Wonanke, C.~W{\"o}ll, {MOFGalaxyNet}: a social network
+  analysis for predicting guest accessibility in metal--organic frameworks
+  utilizing graph convolutional networks, Journal of Cheminformatics 15~(1)
+  (2023) 94.
+\newblock \href {https://doi.org/10.1186/s13321-023-00764-2}
+  {\path{doi:10.1186/s13321-023-00764-2}}.
+
+\bibitem{jalali_blackhole}
+M.~Jalali, A.~D.~D. Wonanke, P.~Friederich, C.~W{\"o}ll, The black hole
+  strategy: Gravity-based representative sampling for frugal graph learning on
+  metal--organic framework networks, Journal of Cheminformatics, in press
+  (2025).
+
+\bibitem{wang2020}
+W.~Wang, et~al., Minilm: Deep self-attention distillation for task-agnostic
+  compression of pre-trained transformers (2020).
+
+\bibitem{trewartha2022}
+A.~Trewartha, et~al., Matbert: Materials-domain language model for text mining
+  in materials science, Patterns 3~(7) (2022) 100488.
+\newblock \href {https://doi.org/10.1016/j.patter.2022.100488}
+  {\path{doi:10.1016/j.patter.2022.100488}}.
+
+\bibitem{gupta2021matscibert}
+T.~Gupta, M.~Zaki, et~al., Matscibert: A materials domain language model for
+  text mining and information extraction, arXiv preprint arXiv:2109.15290
+  (2021).
+
+\bibitem{johnson2019}
+J.~Johnson, M.~Douze, H.~J{\'e}gou, Billion-scale similarity search with gpus,
+  IEEE Transactions on Big Data (2019).
+
+\bibitem{malkov2020hnsw}
+Y.~A. Malkov, D.~A. Yashunin, Efficient and robust approximate nearest neighbor
+  search using hierarchical navigable small world graphs, IEEE Transactions on
+  Pattern Analysis and Machine Intelligence 42~(4) (2020) 824--836.
+\newblock \href {https://doi.org/10.1109/TPAMI.2018.2889473}
+  {\path{doi:10.1109/TPAMI.2018.2889473}}.
+
+\bibitem{neo4j_manual}
+{Neo4j, Inc.}, Neo4j graph database documentation, software documentation
+  (2024).
+
+\end{thebibliography}

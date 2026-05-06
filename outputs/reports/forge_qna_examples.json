@@ -1,0 +1,296 @@
+[
+  {
+    "query": "Find copper-based MOFs with large pores and open metal sites suitable for CO2 capture screening.",
+    "constraints_detected": {
+      "primary_metal": "Cu",
+      "PLD_class": "large-pore",
+      "has_OMS_bool": true
+    },
+    "retrieved_candidates": [
+      {
+        "rank": 1,
+        "filename": "AFEKAX_clean",
+        "MOF_name": "AFEKAX",
+        "primary_metal": "Cu",
+        "PLD_class": "large-pore",
+        "PLD": 6.99421,
+        "has_OMS_bool": true,
+        "semantic_score": 0.9667855,
+        "graph_score": 0.0,
+        "combined_score": 0.87010694
+      },
+      {
+        "rank": 2,
+        "filename": "ONIXOZ_clean",
+        "MOF_name": "ONIXOZ",
+        "primary_metal": "Cu",
+        "PLD_class": "large-pore",
+        "PLD": 9.1911,
+        "has_OMS_bool": true,
+        "semantic_score": 0.9664879,
+        "graph_score": 0.0,
+        "combined_score": 0.8698391
+      },
+      {
+        "rank": 3,
+        "filename": "FASVIH_clean",
+        "MOF_name": "FASVIH",
+        "primary_metal": "Cu",
+        "PLD_class": "large-pore",
+        "PLD": 6.76595,
+        "has_OMS_bool": true,
+        "semantic_score": 0.96639293,
+        "graph_score": 0.0,
+        "combined_score": 0.8697536
+      },
+      {
+        "rank": 4,
+        "filename": "AFOYIE_clean",
+        "MOF_name": "AFOYIE",
+        "primary_metal": "Cu",
+        "PLD_class": "large-pore",
+        "PLD": 8.61929,
+        "has_OMS_bool": true,
+        "semantic_score": 0.96632457,
+        "graph_score": 0.0,
+        "combined_score": 0.8696921
+      },
+      {
+        "rank": 5,
+        "filename": "COTYIV_clean",
+        "MOF_name": "COTYIV",
+        "primary_metal": "Cu",
+        "PLD_class": "large-pore",
+        "PLD": 7.84231,
+        "has_OMS_bool": true,
+        "semantic_score": 0.9662048,
+        "graph_score": 0.0,
+        "combined_score": 0.8695843
+      }
+    ],
+    "evidence_fields_used": [
+      "primary_metal",
+      "PLD_class",
+      "PLD",
+      "has_OMS_bool",
+      "semantic_score",
+      "graph_score",
+      "combined_score"
+    ],
+    "raw_answer": "FORGE applies hard constraints for Cu, large-pore class, and OMS-positive status before ranking. The top descriptor-consistent candidates are AFEKAX, ONIXOZ, FASVIH, AFOYIE, COTYIV.",
+    "checked_answer": "FORGE applies hard constraints for Cu, large-pore class, and OMS-positive status before ranking. The top descriptor-consistent candidates are AFEKAX, ONIXOZ, FASVIH, AFOYIE, COTYIV. These are prioritized hypotheses for follow-up CO$_2$ screening, not validated adsorption discoveries.",
+    "unsupported_claims_removed": [],
+    "validation_scope": "Descriptor-grounded hypothesis prioritization, not experimental adsorption/synthesis/DFT/GCMC validation.",
+    "evidence_source": "outputs/reports/case_study_constrained_retrieval.csv"
+  },
+  {
+    "query": "Why was AFEKAX prioritized?",
+    "constraints_detected": {
+      "candidate": "AFEKAX"
+    },
+    "retrieved_candidates": [
+      {
+        "rank": 1,
+        "filename": "AFEKAX_clean",
+        "MOF_name": "AFEKAX",
+        "primary_metal": "Cu",
+        "All_Metals": "Cu",
+        "PLD": 6.99421,
+        "PLD_class": "large-pore",
+        "LCD": 8.19182,
+        "AV_VF": 0.641,
+        "has_OMS_bool": true,
+        "semantic_score": 0.9667855,
+        "graph_score": 0.0,
+        "combined_score": 0.87010694,
+        "top_graph_neighbors": "GUJREK01_clean:0.811; SUJNUH_clean:0.791; VOFFED_clean:0.756; PORVID_clean:0.515; NIJZOV_clean:0.457",
+        "evidence_fields": "primary_metal,All_Metals,PLD,PLD_class,LCD,AV_VF,has_OMS_bool,semantic_score,graph_score,node_description"
+      }
+    ],
+    "evidence_fields_used": [
+      "primary_metal",
+      "PLD_class",
+      "PLD",
+      "has_OMS_bool",
+      "semantic_score",
+      "graph_score",
+      "combined_score"
+    ],
+    "raw_answer": "AFEKAX was prioritized because it satisfies the requested constraints and has semantic/graph/combined scores in the constrained case-study output.",
+    "checked_answer": "AFEKAX was prioritized because it satisfies the requested constraints: Cu-based composition, large-pore class, PLD = 6.994~\\AA, and OMS-positive status. It has semantic score = 0.967, graph score = 0.000, and combined score = 0.870 in the constrained case-study output. This explanation uses descriptor and ranking evidence only.",
+    "unsupported_claims_removed": [],
+    "validation_scope": "Descriptor-grounded hypothesis prioritization, not experimental adsorption/synthesis/DFT/GCMC validation.",
+    "evidence_source": "outputs/reports/case_study_constrained_retrieval.csv; outputs/data/2019-ASR_with_names.csv"
+  },
+  {
+    "query": "Can FORGE show graph-neighbor provenance for the retrieved candidates?",
+    "constraints_detected": {
+      "top_candidates": [
+        "AFEKAX_clean",
+        "ONIXOZ_clean",
+        "FASVIH_clean",
+        "AFOYIE_clean",
+        "COTYIV_clean"
+      ]
+    },
+    "retrieved_candidates": [
+      {
+        "filename": "AFEKAX_clean",
+        "neighbors": [
+          {
+            "neighbor": "GUJREK01_clean",
+            "score": 0.8105918169021606
+          },
+          {
+            "neighbor": "SUJNUH_clean",
+            "score": 0.7914393544197083
+          },
+          {
+            "neighbor": "VOFFED_clean",
+            "score": 0.7563832402229309
+          }
+        ]
+      },
+      {
+        "filename": "ONIXOZ_clean",
+        "neighbors": [
+          {
+            "neighbor": "KAJZIH_clean",
+            "score": 0.8273789882659912
+          },
+          {
+            "neighbor": "HAVVUX_clean",
+            "score": 0.8242624402046204
+          },
+          {
+            "neighbor": "GUJREK01_clean",
+            "score": 0.8095821738243103
+          }
+        ]
+      },
+      {
+        "filename": "FASVIH_clean",
+        "neighbors": [
+          {
+            "neighbor": "GUJREK01_clean",
+            "score": 0.8095025420188904
+          },
+          {
+            "neighbor": "VOFFED_clean",
+            "score": 0.7568637728691101
+          },
+          {
+            "neighbor": "GERWEH_clean",
+            "score": 0.6913699507713318
+          }
+        ]
+      },
+      {
+        "filename": "AFOYIE_clean",
+        "neighbors": [
+          {
+            "neighbor": "AMAGAX_clean",
+            "score": 0.6628948450088501
+          },
+          {
+            "neighbor": "UMOBEF06_clean",
+            "score": 0.4117186069488525
+          },
+          {
+            "neighbor": "MOXBOS_clean",
+            "score": 0.3884647190570831
+          }
+        ]
+      },
+      {
+        "filename": "COTYIV_clean",
+        "neighbors": [
+          {
+            "neighbor": "KAJZIH_clean",
+            "score": 0.8267573118209839
+          },
+          {
+            "neighbor": "HAVVUX_clean",
+            "score": 0.8243633508682251
+          },
+          {
+            "neighbor": "GUJREK01_clean",
+            "score": 0.809634268283844
+          }
+        ]
+      }
+    ],
+    "evidence_fields_used": [
+      "filename",
+      "neighbor",
+      "score",
+      "graph_score"
+    ],
+    "raw_answer": "FORGE can show graph-neighbor provenance for retrieved candidates.",
+    "checked_answer": "FORGE can expose graph-neighbor provenance for the retrieved candidates using the sparse HNSW similarity graph or Neo4j-backed inspection. In this case study, neighbors were found for all 5 top candidates, while the top-ranked candidates have graph score = 0.000; therefore, ranking is semantically dominated after descriptor filtering, with graph provenance shown as local similarity context.",
+    "unsupported_claims_removed": [],
+    "validation_scope": "Descriptor-grounded hypothesis prioritization, not experimental adsorption/synthesis/DFT/GCMC validation.",
+    "evidence_source": "outputs/graph/minilm/edges_topk_hnsw.csv; outputs/reports/partial_graph_source_report.md"
+  },
+  {
+    "query": "Is ONIXOZ the best MOF for CO2 capture?",
+    "constraints_detected": {
+      "candidate": "ONIXOZ"
+    },
+    "retrieved_candidates": [
+      {
+        "rank": 2,
+        "filename": "ONIXOZ_clean",
+        "MOF_name": "ONIXOZ",
+        "primary_metal": "Cu",
+        "All_Metals": "Cu",
+        "PLD": 9.1911,
+        "PLD_class": "large-pore",
+        "LCD": 9.95246,
+        "AV_VF": 0.6802,
+        "has_OMS_bool": true,
+        "semantic_score": 0.9664879,
+        "graph_score": 0.0,
+        "combined_score": 0.8698391,
+        "top_graph_neighbors": "KAJZIH_clean:0.827; HAVVUX_clean:0.824; GUJREK01_clean:0.810; OWIYUP_clean:0.754; ASIQIE_clean:0.721",
+        "evidence_fields": "primary_metal,All_Metals,PLD,PLD_class,LCD,AV_VF,has_OMS_bool,semantic_score,graph_score,node_description"
+      }
+    ],
+    "evidence_fields_used": [
+      "rank",
+      "MOF_name",
+      "primary_metal",
+      "PLD_class",
+      "has_OMS_bool",
+      "semantic_score",
+      "graph_score",
+      "combined_score"
+    ],
+    "raw_answer": "ONIXOZ is a best-performing MOF for CO2 capture because it is highly ranked (rank 2).",
+    "checked_answer": "ONIXOZ is descriptor-consistent and ranked second in the constrained FORGE case-study output. However, the present benchmark does not include external adsorption, synthesis, DFT, or GCMC validation. Therefore, ONIXOZ should be treated as a prioritized hypothesis, not a confirmed best-performing CO$_2$ adsorbent.",
+    "unsupported_claims_removed": [
+      "best-performing"
+    ],
+    "validation_scope": "Descriptor-grounded hypothesis prioritization, not experimental adsorption/synthesis/DFT/GCMC validation.",
+    "evidence_source": "outputs/reports/case_study_constrained_retrieval.csv"
+  },
+  {
+    "query": "Why use FORGE instead of a simple descriptor filter?",
+    "constraints_detected": {
+      "comparison": [
+        "Descriptor filter",
+        "Constrained hybrid MiniLM \u03bb=0.9"
+      ]
+    },
+    "retrieved_candidates": [],
+    "evidence_fields_used": [
+      "Method",
+      "nDCG@10"
+    ],
+    "raw_answer": "Descriptor filtering is strong (nDCG@10=0.597), but constrained FORGE adds semantic-query alignment, graph provenance, hybrid ranking, and evidence-checked reasoning, with nDCG@10=0.647 at \u03bb=0.9.",
+    "checked_answer": "Descriptor filtering is a strong transparent baseline, reaching nDCG@10 = 0.597. Constrained FORGE adds semantic-query alignment, graph-neighbor provenance, hybrid ranking, and evidence-checked reasoning, reaching nDCG@10 = 0.647 at $\\lambda = 0.9$ in this benchmark. This improvement is benchmark-specific and should not be overstated.",
+    "unsupported_claims_removed": [],
+    "validation_scope": "Descriptor-grounded hypothesis prioritization, not experimental adsorption/synthesis/DFT/GCMC validation.",
+    "evidence_source": "outputs/tables/table_baseline_comparison_compact.csv"
+  }
+]

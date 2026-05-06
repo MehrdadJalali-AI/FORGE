@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+title: "FORGE: Frugal GraphRAG for Auditable Metal-Organic Framework Hypothesis Prioritization"
+message: "If you use this repository, please cite it using the metadata below."
+authors:
+  - family-names: "Jalali"
+    given-names: "Mehrdad"
+repository-code: "https://github.com/<org>/FORGE"

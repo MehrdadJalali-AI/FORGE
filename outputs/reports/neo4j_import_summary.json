@@ -1,0 +1,6 @@
+{
+  "nodes_written": 12020,
+  "edges_loaded": 104746,
+  "embedding_model": "minilm",
+  "neo4j_skipped": true
+}

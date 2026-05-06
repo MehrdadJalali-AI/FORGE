@@ -1,0 +1,1 @@
+Run configuration and outputs are captured in outputs/ with fixed seed in config.yaml.

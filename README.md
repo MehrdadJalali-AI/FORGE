@@ -1,6 +1,9 @@
 # FORGE: Frugal GraphRAG for Auditable Metal-Organic Framework Hypothesis Prioritization
 
 FORGE denotes a Frugal, evidence-Oriented, Retrieval-augmented Graph framework with Evidence checking for auditable MOF hypothesis prioritization.
+<p align="center">
+  <img src="FORGE3.jpg" alt="FORGE conceptual art" width="800">
+</p>
 
 ## Repository Structure
 

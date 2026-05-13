@@ -1,8 +1,6 @@
 # FORGE: Frugal GraphRAG for Auditable Metal-Organic Framework Hypothesis Prioritization
-<p align="center">
-  <img src="FORGE.jpg" alt="FORGE: Frugal GraphRAG for Auditable MOF Hypothesis Prioritization" width="600" height="600">
-</p>
-FORGE is a reproducible GraphRAG pipeline for descriptor-aware, provenance-grounded MOF hypothesis prioritization.
+
+FORGE denotes a Frugal, evidence-Oriented, Retrieval-augmented Graph framework with Evidence checking for auditable MOF hypothesis prioritization.
 
 ## Repository Structure
 
@@ -42,6 +40,18 @@ Optional MatBERT run:
 PYTHONPATH=src python3 scripts/run_full_experiment.py --config config.yaml --run-matbert --skip-neo4j
 ```
 
+## Expanded Benchmark and Stress Test
+
+```bash
+PYTHONPATH=src python3 scripts/build_query_benchmark_v2.py
+PYTHONPATH=src python3 scripts/run_retrieval_benchmark.py --config config.yaml --tasks outputs/benchmarks/forge_query_benchmark_v2.json --model minilm
+PYTHONPATH=src python3 scripts/run_benchmark_v2_analysis.py
+PYTHONPATH=src python3 scripts/run_faithfulness_stress_test.py
+PYTHONPATH=scripts:src python3 scripts/generate_nature_artifacts.py
+```
+
+Main manuscript reporting uses benchmark-v2 (34 descriptor-relevance tasks) as the primary benchmark configuration.
+
 ## Regenerate Figures and Tables
 
 ```bash
@@ -54,6 +64,13 @@ PYTHONPATH=src python3 scripts/generate_tables.py --config config.yaml
 ```bash
 cd manuscript
 latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex
+latexmk -pdf -interaction=nonstopmode -halt-on-error supplementary.tex
+```
+
+## One-Command Reproducibility
+
+```bash
+bash scripts/reproduce_all.sh
 ```
 
 ## Validation Scope

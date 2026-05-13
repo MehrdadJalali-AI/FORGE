@@ -1,0 +1,11 @@
+rank,mof,filename,in_graph,n_neighbors,top_neighbor_1,top_neighbor_2,top_neighbor_3,is_seed,seed_neighbors,max_seed_w_sv,recorded_graph_score,semantic_score
+1,AFEKAX,AFEKAX_clean,True,68,GUJREK01_clean:0.853,URUWIP_clean:0.839,SUJNUH_clean:0.820,False,-,0.0,0.0,0.9667855
+2,ONIXOZ,ONIXOZ_clean,True,12,ITIPOS_clean:0.706,GUJREK_clean:0.573,IYEHAX_clean:0.037,False,-,0.0,0.0,0.9664879
+3,FASVIH,FASVIH_clean,True,71,WURNOO_clean:0.859,GUJREK01_clean:0.852,URUWIP_clean:0.840,False,-,0.0,0.0,0.96639293
+4,AFOYIE,AFOYIE_clean,True,20,QIWCOQ_clean:0.798,ENEQUL_clean:0.793,VIMRAM_clean:0.780,False,-,0.0,0.0,0.96632457
+5,COTYIV,COTYIV_clean,True,83,GERPUP_clean:1.038,EKADIF_clean:1.037,XANZAQ04_clean:0.859,False,-,0.0,0.0,0.9662048
+6,PETWES,PETWES_clean,True,84,GERPUP_clean:1.039,NUGROX_clean:0.984,IVEHEW_manual:0.875,False,-,0.0,0.0,0.96591896
+7,YOLGUB,YOLGUB_clean,True,123,XANZAQ06_clean:1.051,GERPUP_clean:1.036,EKADIF_clean:1.034,False,-,0.0,0.0,0.965472
+8,CETHEQ,CETHEQ_clean,True,127,XANZAQ06_clean:1.051,GERPUP_clean:1.036,EKADIF_clean:1.034,False,-,0.0,0.0,0.965472
+9,EMUBOF,EMUBOF_clean,True,21,QIWCOQ_clean:0.799,ENEQUL_clean:0.790,RAGREY_charged:0.739,False,-,0.0,0.0,0.9654554
+10,ASIQEA,ASIQEA_clean,True,11,HOZTOG_clean:0.698,COTYIV_clean:0.029,PETWES_clean:0.029,False,-,0.0,0.0,0.9651356

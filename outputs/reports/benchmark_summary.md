@@ -5,17 +5,17 @@ Descriptor-relevance benchmarks were used; these are not experimental adsorption
 Top methods by mean nDCG@10:
 | method_name                           |   nDCG@10 |   Precision@10 |   Recall@10 |
 |:--------------------------------------|----------:|---------------:|------------:|
-| constrained_hybrid_minilm_lambda_0.9  |  0.646989 |       0.622222 |  0.0141613  |
-| constrained_hybrid_minilm_lambda_0.7  |  0.616211 |       0.6      |  0.0229842  |
-| constrained_hybrid_matbert_lambda_0.9 |  0.613912 |       0.622222 |  0.00986452 |
-| descriptor_filter_baseline            |  0.597388 |       0.611111 |  0.00809495 |
-| hybrid_matbert_lambda_0.7             |  0.530001 |       0.533333 |  0.0106405  |
-| hybrid_minilm_lambda_0.9              |  0.450215 |       0.433333 |  0.0103267  |
-| vector_only_minilm                    |  0.450215 |       0.433333 |  0.0103267  |
-| vector_only_matbert                   |  0.445758 |       0.422222 |  0.00578893 |
-| hybrid_matbert_lambda_0.9             |  0.445112 |       0.422222 |  0.00578893 |
-| hybrid_minilm_lambda_0.7              |  0.426797 |       0.455556 |  0.0187825  |
-| lexical_bm25                          |  0.421775 |       0.411111 |  0.00456517 |
-| graph_only_minilm                     |  0.265573 |       0.311111 |  0.00342376 |
+| constrained_hybrid_matbert_lambda_0.9 | 0.631746  |       0.63125  | 0.018505    |
+| vector_only_matbert                   | 0.595645  |       0.584375 | 0.0176462   |
+| hybrid_matbert_lambda_0.9             | 0.593137  |       0.58125  | 0.0174392   |
+| lexical_bm25                          | 0.591058  |       0.575    | 0.0162613   |
+| hybrid_matbert_lambda_0.7             | 0.589384  |       0.603125 | 0.0158874   |
+| descriptor_filter_baseline            | 0.381215  |       0.38125  | 0.00483175  |
+| constrained_hybrid_minilm_lambda_0.7  | 0.317385  |       0.315625 | 0.00363902  |
+| constrained_hybrid_minilm_lambda_0.9  | 0.30976   |       0.3125   | 0.00375835  |
+| hybrid_minilm_lambda_0.5              | 0.0664219 |       0.065625 | 0.000274933 |
+| hybrid_minilm_lambda_0.3              | 0.0575759 |       0.059375 | 0.000299363 |
+| graph_only_minilm                     | 0.0563647 |       0.065625 | 0.000350611 |
+| hybrid_minilm_lambda_0.7              | 0.04781   |       0.04375  | 0.000146259 |
 
 external validation not run because no external adsorption dataset was provided.

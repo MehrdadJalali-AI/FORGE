@@ -1,0 +1,10 @@
+method,baseline,metric,delta_mean,delta_ci_lo,delta_ci_hi,tasks_with_positive_delta,tasks_with_negative_delta,tasks_with_zero_delta,n_tasks
+constrained_hybrid_matbert_lambda_0.9,vector_only_matbert,nDCG@10,0.036100414035644596,-0.023348195402181145,0.12024180884280808,3,5,24,32
+constrained_hybrid_matbert_lambda_0.9,vector_only_matbert,Hit@10,0.03125,-0.09375,0.15625,3,2,27,32
+constrained_hybrid_matbert_lambda_0.9,vector_only_matbert,Precision@10,0.046875,-0.012499999999999999,0.13125,3,3,26,32
+hybrid_matbert_lambda_0.9,vector_only_matbert,nDCG@10,-0.002508625079809938,-0.007029652505165561,0.0,0,3,29,32
+hybrid_matbert_lambda_0.9,vector_only_matbert,Hit@10,0.0,0.0,0.0,0,0,32,32
+hybrid_matbert_lambda_0.9,vector_only_matbert,Precision@10,-0.0031249999999999993,-0.009374999999999998,0.0,0,1,31,32
+hybrid_matbert_lambda_0.7,vector_only_matbert,nDCG@10,-0.006261420410773995,-0.10257098328822177,0.09458288046366191,6,6,20,32
+hybrid_matbert_lambda_0.7,vector_only_matbert,Hit@10,0.03125,0.0,0.09375,1,0,31,32
+hybrid_matbert_lambda_0.7,vector_only_matbert,Precision@10,0.018750000000000003,-0.075,0.12187500000000001,6,4,22,32

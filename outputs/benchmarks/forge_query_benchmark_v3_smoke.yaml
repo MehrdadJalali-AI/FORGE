@@ -1,0 +1,31 @@
+tasks:
+- id: mp_cu_large_pore
+  family: metal_pore
+  query: Find copper-based MOFs with large pores
+  relevance:
+    primary_metal: Cu
+    PLD_class: large-pore
+- id: mp_cu_medium_pore
+  family: metal_pore
+  query: Find copper-based MOFs with medium pores
+  relevance:
+    primary_metal: Cu
+    PLD_class: medium-pore
+- id: mp_cu_small_pore
+  family: metal_pore
+  query: Find copper-based MOFs with small pores
+  relevance:
+    primary_metal: Cu
+    PLD_class: small-pore
+- id: mp_cu_nonporous
+  family: metal_pore
+  query: Find copper-based MOFs with nonporouss
+  relevance:
+    primary_metal: Cu
+    PLD_class: nonporous
+- id: mp_zn_large_pore
+  family: metal_pore
+  query: Find zinc-based MOFs with large pores
+  relevance:
+    primary_metal: Zn
+    PLD_class: large-pore

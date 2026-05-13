@@ -1,0 +1,18 @@
+\begin{tabular}{llllrrrr}
+\toprule
+Method & Encoder & Constraint mode & Lambda & P@10 & nDCG@10 & Hit@10 & Latency_s \\
+\midrule
+constrained_hybrid_matbert_lambda_0.9 & MatBERT & Hard+semantic & 0.9 & 0.631000 & 0.632000 & 0.719000 & 2.115000 \\
+vector_only_matbert & MatBERT & None/implicit & - & 0.584000 & 0.596000 & 0.688000 & 0.101000 \\
+hybrid_matbert_lambda_0.9 & MatBERT & None/implicit & 0.9 & 0.581000 & 0.593000 & 0.688000 & 2.263000 \\
+lexical_bm25 & - & None/implicit & - & 0.575000 & 0.591000 & 0.812000 & 0.163000 \\
+hybrid_matbert_lambda_0.7 & MatBERT & None/implicit & 0.7 & 0.603000 & 0.589000 & 0.719000 & 2.303000 \\
+descriptor_filter_baseline & - & None/implicit & - & 0.381000 & 0.381000 & 0.594000 & 0.007000 \\
+constrained_hybrid_minilm_lambda_0.7 & MiniLM & Hard+semantic & 0.7 & 0.316000 & 0.317000 & 0.500000 & 2.126000 \\
+constrained_hybrid_minilm_lambda_0.9 & MiniLM & Hard+semantic & 0.9 & 0.312000 & 0.310000 & 0.531000 & 2.116000 \\
+hybrid_minilm_lambda_0.5 & MiniLM & None/implicit & 0.5 & 0.066000 & 0.066000 & 0.094000 & 2.226000 \\
+hybrid_minilm_lambda_0.3 & MiniLM & None/implicit & 0.3 & 0.059000 & 0.058000 & 0.094000 & 2.234000 \\
+graph_only_minilm & MiniLM & None/implicit & - & 0.066000 & 0.056000 & 0.094000 & 2.131000 \\
+hybrid_minilm_lambda_0.7 & MiniLM & None/implicit & 0.7 & 0.044000 & 0.048000 & 0.094000 & 2.229000 \\
+\bottomrule
+\end{tabular}

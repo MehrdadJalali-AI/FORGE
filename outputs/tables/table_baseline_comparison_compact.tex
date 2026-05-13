@@ -1,16 +1,20 @@
 \begin{tabular}{lrrrr}
 \toprule
-Method & P@10 & nDCG@10 & Hit@10 & Latency\_s \\
+Method & P@10 & nDCG@10 & Hit@10 & Latency_s \\
 \midrule
-Constrained hybrid MiniLM $\lambda$=0.9 & 0.622 & 0.647 & 0.889 & 2.358 \\
-Constrained hybrid MiniLM $\lambda$=0.7 & 0.600 & 0.616 & 0.889 & 2.379 \\
-Constrained hybrid MatBERT $\lambda$=0.9 & 0.622 & 0.614 & 0.778 & 2.343 \\
-Descriptor filter & 0.611 & 0.597 & 0.778 & 0.012 \\
-Hybrid MatBERT $\lambda$=0.7 & 0.533 & 0.530 & 0.667 & 2.708 \\
-Hybrid MiniLM $\lambda$=0.9 & 0.433 & 0.450 & 0.667 & 2.616 \\
-Vector-only MiniLM & 0.433 & 0.450 & 0.667 & 0.111 \\
-Vector-only MatBERT & 0.422 & 0.446 & 0.556 & 0.163 \\
-Hybrid MatBERT $\lambda$=0.9 & 0.422 & 0.445 & 0.556 & 2.499 \\
-Hybrid MiniLM $\lambda$=0.7 & 0.456 & 0.427 & 0.667 & 2.537 \\
+constrained_hybrid_matbert_lambda_0.9 & 0.631000 & 0.632000 & 0.719000 & 2.115000 \\
+vector_only_matbert & 0.584000 & 0.596000 & 0.688000 & 0.101000 \\
+hybrid_matbert_lambda_0.9 & 0.581000 & 0.593000 & 0.688000 & 2.263000 \\
+lexical_bm25 & 0.575000 & 0.591000 & 0.812000 & 0.163000 \\
+hybrid_matbert_lambda_0.7 & 0.603000 & 0.589000 & 0.719000 & 2.303000 \\
+descriptor_filter_baseline & 0.381000 & 0.381000 & 0.594000 & 0.007000 \\
+constrained_hybrid_minilm_lambda_0.7 & 0.316000 & 0.317000 & 0.500000 & 2.126000 \\
+constrained_hybrid_minilm_lambda_0.9 & 0.312000 & 0.310000 & 0.531000 & 2.116000 \\
+hybrid_minilm_lambda_0.5 & 0.066000 & 0.066000 & 0.094000 & 2.226000 \\
+hybrid_minilm_lambda_0.3 & 0.059000 & 0.058000 & 0.094000 & 2.234000 \\
+graph_only_minilm & 0.066000 & 0.056000 & 0.094000 & 2.131000 \\
+hybrid_minilm_lambda_0.7 & 0.044000 & 0.048000 & 0.094000 & 2.229000 \\
+hybrid_minilm_lambda_0.9 & 0.044000 & 0.041000 & 0.156000 & 2.239000 \\
+vector_only_minilm & 0.044000 & 0.040000 & 0.188000 & 0.084000 \\
 \bottomrule
 \end{tabular}

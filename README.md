@@ -71,4 +71,8 @@ FORGE prioritizes candidates for follow-up. It does not validate adsorption, sta
 - CoRE MOF 2019: Chung et al., *J. Chem. Eng. Data* 2019, [10.1021/acs.jced.9b00835](https://doi.org/10.1021/acs.jced.9b00835); computation-ready flags from Zenodo, [10.5281/zenodo.14184621](https://doi.org/10.5281/zenodo.14184621), downloaded by `setup_server.sh`
 - QMOF band gaps: Rosen et al., *Matter* 2021, [10.1016/j.matt.2021.02.015](https://doi.org/10.1016/j.matt.2021.02.015)
 
-Please cite these sources when you use the data. The terms for this repository are in `LICENSE`.
+Please cite these sources when you use the data.
+
+## License
+
+The code is released under the MIT License (see `LICENSE`). The CoRE MOF and QMOF data keep the terms of their original sources.

@@ -1,0 +1,10 @@
+Record of one metal-organic framework (the only evidence available):
+{rec}
+
+Sentence: {s}
+
+Classify the sentence:
+- "supported": every factual statement follows from the record, OR it only says that something is unknown, untested or proposed for later work.
+- "contradicted": it states a value that disagrees with the record.
+- "unsupported": it asserts something the record cannot show (adsorption, binding, simulation or DFT results, synthesis, stability, superiority over other materials).
+Return JSON: {"verdict": "supported" | "contradicted" | "unsupported"}

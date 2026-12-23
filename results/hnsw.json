@@ -1,0 +1,23 @@
+{
+ "minilm": {
+  "recall_at_k": 0.9720465890183029,
+  "k": 10,
+  "M": 32,
+  "efConstruction": 80,
+  "efSearch": 64
+ },
+ "matscibert": {
+  "recall_at_k": 0.9964808652246256,
+  "k": 10,
+  "M": 32,
+  "efConstruction": 80,
+  "efSearch": 64
+ },
+ "bge": {
+  "recall_at_k": 0.984242928452579,
+  "k": 10,
+  "M": 32,
+  "efConstruction": 80,
+  "efSearch": 64
+ }
+}

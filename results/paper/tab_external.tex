@@ -1,0 +1,34 @@
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Predictor & MAE (eV) or AUROC & $R^2$ \\
+\midrule
+\multicolumn{3}{@{}l}{\textit{PBE band gap (QMOF), all, $n=2,141$}} \\
+Tabular & 0.546 $\pm$ 0.005 & 0.619 \\
++ similarity graph & 0.559 $\pm$ 0.003 & 0.605 \\
++ provenance graph & 0.537 $\pm$ 0.006 & 0.631 \\
++ permuted provenance (null) & 0.551 $\pm$ 0.004 & 0.613 \\
+Provenance vote only & 0.992 $\pm$ 0.004 & 0.116 \\
+Similarity vote only & 0.707 $\pm$ 0.003 & 0.460 \\
+\multicolumn{3}{@{}l}{\textit{PBE band gap (QMOF), with provenance neighbours, $n=1,102$}} \\
+Tabular & 0.521 $\pm$ 0.008 & 0.639 \\
++ similarity graph & 0.537 $\pm$ 0.006 & 0.621 \\
++ provenance graph & 0.504 $\pm$ 0.011 & 0.659 \\
++ permuted provenance (null) & 0.530 $\pm$ 0.008 & 0.630 \\
+Provenance vote only & 0.894 $\pm$ 0.007 & 0.231 \\
+Similarity vote only & 0.696 $\pm$ 0.004 & 0.464 \\
+\multicolumn{3}{@{}l}{\textit{computation-ready flag (CoRE 2019 v2), all, $n=12,020$}} \\
+Tabular & 0.763 $\pm$ 0.002 & -- \\
++ similarity graph & 0.766 $\pm$ 0.001 & -- \\
++ provenance graph & 0.789 $\pm$ 0.002 & -- \\
++ permuted provenance (null) & 0.759 $\pm$ 0.002 & -- \\
+Provenance vote only & 0.672 $\pm$ 0.003 & -- \\
+Similarity vote only & 0.717 $\pm$ 0.002 & -- \\
+\multicolumn{3}{@{}l}{\textit{computation-ready flag (CoRE 2019 v2), with provenance neighbours, $n=6,160$}} \\
+Tabular & 0.782 $\pm$ 0.002 & -- \\
++ similarity graph & 0.788 $\pm$ 0.001 & -- \\
++ provenance graph & 0.833 $\pm$ 0.002 & -- \\
++ permuted provenance (null) & 0.778 $\pm$ 0.001 & -- \\
+Provenance vote only & 0.774 $\pm$ 0.003 & -- \\
+Similarity vote only & 0.736 $\pm$ 0.001 & -- \\
+\bottomrule
+\end{tabular}

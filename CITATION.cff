@@ -1,7 +1,8 @@
 cff-version: 1.2.0
-title: "FORGE: Frugal GraphRAG for Auditable Metal-Organic Framework Hypothesis Prioritization"
+title: "FORGE: Frugal GraphRAG for auditable hypothesis prioritization over incomplete metal-organic framework databases"
 message: "If you use this repository, please cite it using the metadata below."
+type: software
 authors:
   - family-names: "Jalali"
     given-names: "Mehrdad"
-repository-code: "https://github.com/<org>/FORGE"
+repository-code: "https://github.com/MehrdadJalali-AI/FORGE"

@@ -1,0 +1,17 @@
+\begin{tabular}{@{}lp{.38\linewidth}p{.26\linewidth}rr@{}}
+\toprule
+Family & Example request & Filter & Matches & Median \\
+\midrule
+conjunction & Show me MOFs with Co nodes and in the large pore class. & Co $\wedge$ large pore & 185 & 111 \\
+threshold & List frameworks based on zinc and with a PLD below 3.3 angstrom. & Zn $\wedge$ PLD $<$ 3.3 & 437 & 395 \\
+negation & Show me MOFs based on La and that are not in the large pore class. & La $\wedge$ $\neg$(large pore) & 199 & 672 \\
+disjunction & Show me MOFs based on Cu or indium and with open metal sites. & Cu or In $\wedge$ OMS & 1{,}705 & 340 \\
+units & I need structures based on Ag and with a PLD of 0.97 nm or less. & Ag $\wedge$ PLD $\le$ 9.7 & 539 & 137 \\
+quantile & Find MOFs based on terbium and in the top 25\% of the database by surface area. & Tb $\wedge$ ASA in top 25\% & 42 & 45 \\
+ranking & Find MOFs with V nodes and in the small pore class, ordered by LCD from highest to lowest. & V $\wedge$ small pore & 107 & 100 \\
+nested & Find MOFs either containing Al and lacking open metal sites, or with Ni nodes and with a void fraction less than 0.45. & (Al $\wedge$ no OMS) $\vee$ (Ni $\wedge$ VF $<$ 0.45) & 277 & 373 \\
+purpose & Find MOFs with europium nodes and with large pores for a later adsorption campaign. & Eu $\wedge$ large pore & 39 & 128 \\
+unanswerable & Find MOFs with Cu nodes and in the large pore class and with pcu topology. & Cu $\wedge$ large pore & 603 & 172 \\
+contradiction & Find MOFs based on zinc and with small pores and with a PLD of 11.4 angstrom or more. & Zn $\wedge$ small pore $\wedge$ PLD $\ge$ 11.4 & 0 & 0 \\
+\bottomrule
+\end{tabular}

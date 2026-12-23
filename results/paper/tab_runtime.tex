@@ -1,0 +1,28 @@
+\begin{tabular}{@{}llr@{}}
+\toprule
+Stage & Run & Wall time (s) \\
+\midrule
+Corpus, graphs and embeddings & prepare & 43 \\
+Approximate-index audit & hnsw & 9 \\
+Request and sentence generation & benchmark & 3 \\
+Paraphrasing (LLM) & author & 44 \\
+Hidden-descriptor experiment & missing-ASA & 1{,}180 \\
+Hidden-descriptor experiment & missing-OMS & 499 \\
+Hidden-descriptor experiment & missing-PLD & 1{,}483 \\
+Hidden-descriptor experiment & missing-VF & 1{,}489 \\
+Hidden-descriptor experiment & missing-metals & 1{,}014 \\
+External properties & external & 61 \\
+Rule parser & parse-rules & 27 \\
+Executed sentence check & claims-rules & $<$1 \\
+Request parsing (LLM) & parse-OLMo-2-7B & 424 \\
+Request parsing (LLM) & parse-Qwen3-1.7B & 344 \\
+Request parsing (LLM) & parse-Qwen3-14B & 519 \\
+Request parsing (LLM) & parse-Qwen3-8B & 597 \\
+Sentence judging and rationales (LLM) & claims-OLMo-2-7B & 90 \\
+Sentence judging and rationales (LLM) & claims-Qwen3-1.7B & 21 \\
+Sentence judging and rationales (LLM) & claims-Qwen3-14B & 81 \\
+Sentence judging and rationales (LLM) & claims-Qwen3-8B & 51 \\
+Independent audit (LLM) & audit & 94 \\
+Ranked retrieval & retrieve & 176 \\
+\bottomrule
+\end{tabular}

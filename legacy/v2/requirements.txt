@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+scipy
+matplotlib
+networkx
+pyyaml
+tqdm
+sentence-transformers
+transformers
+torch
+faiss-cpu
+neo4j
+rank-bm25
+pytest
+python-louvain

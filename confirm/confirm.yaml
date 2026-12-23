@@ -1,0 +1,8 @@
+results: results_confirm
+inputs: inputs
+author: microsoft/phi-4            # paraphrases and audit only
+systems: [Qwen/Qwen3-14B, Qwen/Qwen3-8B, Qwen/Qwen3-1.7B, allenai/OLMo-2-1124-7B-Instruct]
+main: Qwen/Qwen3-14B
+workers: 48
+bootstrap: 10000
+margin: 5

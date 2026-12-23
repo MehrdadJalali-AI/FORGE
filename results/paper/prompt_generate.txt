@@ -1,0 +1,5 @@
+Records retrieved for the request "{q}":
+{recs}
+
+{ask}
+Write at most 120 words, in complete sentences, naming each material by its identifier.

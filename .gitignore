@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+# large or machine-specific run files
+results*/llm_cache/
+results*/embeddings/
+results*/logs/vllm_*.log
+data/external/ASR_*.csv
+manuscript/
+*.tar.gz

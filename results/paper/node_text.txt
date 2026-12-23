@@ -1,0 +1,8 @@
+MOF record 1499489-acs.cgd.6b01265_1499490_clean.
+Metals: Cu.
+Pore limiting diameter 3.77 angstrom (small pore).
+Largest cavity diameter 10.85 angstrom.
+Crystal density 0.884 g/cm3.
+Accessible surface area 1924 m2/g.
+Void fraction 0.646.
+No open metal sites.

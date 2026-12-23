@@ -1,0 +1,73 @@
+{
+ "n": 12020,
+ "families": 11041,
+ "n_refcode": 11477,
+ "oms_yes": 7977,
+ "multi_metal": 2087,
+ "pore_class": {
+  "small": 6862,
+  "large": 2672,
+  "medium": 2486
+ },
+ "env": {
+  "python": "3.11.13",
+  "platform": "Linux-6.8.0-155-generic-x86_64-with-glibc2.35",
+  "numpy": "2.2.6",
+  "scipy": "1.17.1",
+  "sklearn": "1.9.1"
+ },
+ "graphs": {
+  "similarity": {
+   "nodes": 12020,
+   "edges": 82334,
+   "density": 0.0011398203537687625,
+   "mean_degree": 13.699500831946755,
+   "median_degree": 13.0,
+   "max_degree": 40,
+   "components": 1,
+   "largest_component": 1.0
+  },
+  "provenance": {
+   "nodes": 12020,
+   "edges": 9682,
+   "density": 0.00013403625070067236,
+   "mean_degree": 1.610981697171381,
+   "median_degree": 1.0,
+   "max_degree": 35,
+   "components": 7481,
+   "largest_component": 0.002995008319467554,
+   "covered": 0.5833610648918469
+  },
+  "edge_overlap": 0.36717620326378847,
+  "text:minilm": {
+   "nodes": 12020,
+   "edges": 100933,
+   "density": 0.001397302302413857,
+   "mean_degree": 16.794176372712148,
+   "median_degree": 13.0,
+   "max_degree": 264,
+   "components": 3,
+   "largest_component": 0.9974209650582363
+  },
+  "text:matscibert": {
+   "nodes": 12020,
+   "edges": 94888,
+   "density": 0.0013136161698497624,
+   "mean_degree": 15.788352745424293,
+   "median_degree": 12.0,
+   "max_degree": 286,
+   "components": 3,
+   "largest_component": 0.9970881863560732
+  },
+  "text:bge": {
+   "nodes": 12020,
+   "edges": 105857,
+   "density": 0.0014654694681285967,
+   "mean_degree": 17.613477537437603,
+   "median_degree": 12.0,
+   "max_degree": 265,
+   "components": 1,
+   "largest_component": 1.0
+  }
+ }
+}

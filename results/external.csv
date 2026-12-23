@@ -1,0 +1,141 @@
+target,seed,method,subset,n,mae,r2,auroc
+PBE band gap (QMOF),0,tabular,all,2141,0.5485722662852023,0.6122287180144319,
+PBE band gap (QMOF),0,tabular,with provenance neighbours,1102,0.5267531461867405,0.6250026132386445,
+PBE band gap (QMOF),0,tabular+similarity,all,2141,0.5614938503216926,0.602999327948093,
+PBE band gap (QMOF),0,tabular+similarity,with provenance neighbours,1102,0.5386069689673915,0.6093938868570348,
+PBE band gap (QMOF),0,tabular+provenance,all,2141,0.5468871408021131,0.6205027533187306,
+PBE band gap (QMOF),0,tabular+provenance,with provenance neighbours,1102,0.5220336682457735,0.6358652393859607,
+PBE band gap (QMOF),0,tabular+provenance-permuted,all,2141,0.5571638751343992,0.6052578664072457,
+PBE band gap (QMOF),0,tabular+provenance-permuted,with provenance neighbours,1102,0.5395252573578346,0.6122308674404854,
+PBE band gap (QMOF),0,vote:similarity,all,2141,0.7052287265976123,0.461975085921729,
+PBE band gap (QMOF),0,vote:similarity,with provenance neighbours,1102,0.6973940995088724,0.457937869641023,
+PBE band gap (QMOF),0,vote:provenance,all,2141,0.9947591175220786,0.10699568825892458,
+PBE band gap (QMOF),0,vote:provenance,with provenance neighbours,1102,0.8993403887866793,0.21254360868129396,
+PBE band gap (QMOF),0,vote:provenance-permuted,all,2141,1.1039113297054322,-0.040512493405672645,
+PBE band gap (QMOF),0,vote:provenance-permuted,with provenance neighbours,1102,1.1006378321941794,-0.0580453927527842,
+PBE band gap (QMOF),1,tabular,all,2141,0.5381487744638623,0.6252915008249041,
+PBE band gap (QMOF),1,tabular,with provenance neighbours,1102,0.5100464051999374,0.6524134229176031,
+PBE band gap (QMOF),1,tabular+similarity,all,2141,0.5554981143617684,0.6046514413906318,
+PBE band gap (QMOF),1,tabular+similarity,with provenance neighbours,1102,0.531264554143124,0.6245180145963204,
+PBE band gap (QMOF),1,tabular+provenance,all,2141,0.530339478818646,0.6411106508812697,
+PBE band gap (QMOF),1,tabular+provenance,with provenance neighbours,1102,0.4940132818789779,0.6757765314950361,
+PBE band gap (QMOF),1,tabular+provenance-permuted,all,2141,0.5469874235189657,0.6169237979890073,
+PBE band gap (QMOF),1,tabular+provenance-permuted,with provenance neighbours,1102,0.5197568893466561,0.6436956951251716,
+PBE band gap (QMOF),1,vote:similarity,all,2141,0.7044769422248683,0.4622364767863497,
+PBE band gap (QMOF),1,vote:similarity,with provenance neighbours,1102,0.691312069502935,0.472140665016504,
+PBE band gap (QMOF),1,vote:provenance,all,2141,0.994080967218925,0.11335076413581613,
+PBE band gap (QMOF),1,vote:provenance,with provenance neighbours,1102,0.8982799708267353,0.2252510218220085,
+PBE band gap (QMOF),1,vote:provenance-permuted,all,2141,1.096288466045225,-0.030775210231924532,
+PBE band gap (QMOF),1,vote:provenance-permuted,with provenance neighbours,1102,1.0908623634711765,-0.044248428168031984,
+PBE band gap (QMOF),2,tabular,all,2141,0.5491108988028552,0.6136824446864766,
+PBE band gap (QMOF),2,tabular,with provenance neighbours,1102,0.5244013728837653,0.6281497590539238,
+PBE band gap (QMOF),2,tabular+similarity,all,2141,0.5615847371634373,0.6044298394267007,
+PBE band gap (QMOF),2,tabular+similarity,with provenance neighbours,1102,0.5362668404427091,0.6271567667845415,
+PBE band gap (QMOF),2,tabular+provenance,all,2141,0.5354755833910636,0.631431966744993,
+PBE band gap (QMOF),2,tabular+provenance,with provenance neighbours,1102,0.5000412105882552,0.6625822180174123,
+PBE band gap (QMOF),2,tabular+provenance-permuted,all,2141,0.5506692726594166,0.6106312876525308,
+PBE band gap (QMOF),2,tabular+provenance-permuted,with provenance neighbours,1102,0.5313839163490021,0.6300295458414942,
+PBE band gap (QMOF),2,vote:similarity,all,2141,0.7116734113428927,0.4569102682594931,
+PBE band gap (QMOF),2,vote:similarity,with provenance neighbours,1102,0.7016094690054755,0.46093975454017155,
+PBE band gap (QMOF),2,vote:provenance,all,2141,0.9932787633913629,0.11763618843943924,
+PBE band gap (QMOF),2,vote:provenance,with provenance neighbours,1102,0.8969343156773957,0.23389926515438608,
+PBE band gap (QMOF),2,vote:provenance-permuted,all,2141,1.0980442113408588,-0.03677161355746028,
+PBE band gap (QMOF),2,vote:provenance-permuted,with provenance neighbours,1102,1.0942509268958283,-0.05126792003156866,
+PBE band gap (QMOF),3,tabular,all,2141,0.5487672868896608,0.6181430860981815,
+PBE band gap (QMOF),3,tabular,with provenance neighbours,1102,0.5277985727372954,0.6347804116236828,
+PBE band gap (QMOF),3,tabular+similarity,all,2141,0.5610028716952781,0.6058707950339073,
+PBE band gap (QMOF),3,tabular+similarity,with provenance neighbours,1102,0.5466559729385534,0.6143781690222543,
+PBE band gap (QMOF),3,tabular+provenance,all,2141,0.5373731682082593,0.6256907584450611,
+PBE band gap (QMOF),3,tabular+provenance,with provenance neighbours,1102,0.5053666430368213,0.6488412839792814,
+PBE band gap (QMOF),3,tabular+provenance-permuted,all,2141,0.5508047864451179,0.6139169602012886,
+PBE band gap (QMOF),3,tabular+provenance-permuted,with provenance neighbours,1102,0.5345159488297248,0.622879068777116,
+PBE band gap (QMOF),3,vote:similarity,all,2141,0.7052444886644972,0.4551353578322608,
+PBE band gap (QMOF),3,vote:similarity,with provenance neighbours,1102,0.6956146543117089,0.45281873946247664,
+PBE band gap (QMOF),3,vote:provenance,all,2141,0.9855499651465397,0.12350372234698037,
+PBE band gap (QMOF),3,vote:provenance,with provenance neighbours,1102,0.8815148261655232,0.24588453447015446,
+PBE band gap (QMOF),3,vote:provenance-permuted,all,2141,1.103096308394549,-0.04728751845703183,
+PBE band gap (QMOF),3,vote:provenance-permuted,with provenance neighbours,1102,1.098811024564222,-0.06204361443368045,
+PBE band gap (QMOF),4,tabular,all,2141,0.5456146134644598,0.6245835177152036,
+PBE band gap (QMOF),4,tabular,with provenance neighbours,1102,0.5148275976587224,0.6558606139868013,
+PBE band gap (QMOF),4,tabular+similarity,all,2141,0.5560359395029426,0.604796428708013,
+PBE band gap (QMOF),4,tabular+similarity,with provenance neighbours,1102,0.5307780135213472,0.6282899594188504,
+PBE band gap (QMOF),4,tabular+provenance,all,2141,0.5366804242986322,0.6340427957836998,
+PBE band gap (QMOF),4,tabular+provenance,with provenance neighbours,1102,0.49952525223073124,0.6696075549119751,
+PBE band gap (QMOF),4,tabular+provenance-permuted,all,2141,0.5515161493916401,0.6168818486128733,
+PBE band gap (QMOF),4,tabular+provenance-permuted,with provenance neighbours,1102,0.5233048535147199,0.6427173838331381,
+PBE band gap (QMOF),4,vote:similarity,all,2141,0.7088843026460948,0.4627055875953615,
+PBE band gap (QMOF),4,vote:similarity,with provenance neighbours,1102,0.6934826049859576,0.4744385586291072,
+PBE band gap (QMOF),4,vote:provenance,all,2141,0.991999069079217,0.11865933632646852,
+PBE band gap (QMOF),4,vote:provenance,with provenance neighbours,1102,0.8939760031137068,0.2362807936956668,
+PBE band gap (QMOF),4,vote:provenance-permuted,all,2141,1.0988413179810275,-0.03813405222303046,
+PBE band gap (QMOF),4,vote:provenance-permuted,with provenance neighbours,1102,1.0915854259670925,-0.04813778531496116,
+computation-ready flag (CoRE 2019 v2),0,tabular,all,12020,,,0.7634213458111452
+computation-ready flag (CoRE 2019 v2),0,tabular,with provenance neighbours,6160,,,0.7815936658494433
+computation-ready flag (CoRE 2019 v2),0,tabular+similarity,all,12020,,,0.767311394055057
+computation-ready flag (CoRE 2019 v2),0,tabular+similarity,with provenance neighbours,6160,,,0.7879725627319374
+computation-ready flag (CoRE 2019 v2),0,tabular+provenance,all,12020,,,0.7868485135126484
+computation-ready flag (CoRE 2019 v2),0,tabular+provenance,with provenance neighbours,6160,,,0.8308625859089265
+computation-ready flag (CoRE 2019 v2),0,tabular+provenance-permuted,all,12020,,,0.7605499047191058
+computation-ready flag (CoRE 2019 v2),0,tabular+provenance-permuted,with provenance neighbours,6160,,,0.7793886633709791
+computation-ready flag (CoRE 2019 v2),0,vote:similarity,all,12020,,,0.7170711138707124
+computation-ready flag (CoRE 2019 v2),0,vote:similarity,with provenance neighbours,6160,,,0.736690540305186
+computation-ready flag (CoRE 2019 v2),0,vote:provenance,all,12020,,,0.6736483360713607
+computation-ready flag (CoRE 2019 v2),0,vote:provenance,with provenance neighbours,6160,,,0.7731273394692069
+computation-ready flag (CoRE 2019 v2),0,vote:provenance-permuted,all,12020,,,0.5001514043758842
+computation-ready flag (CoRE 2019 v2),0,vote:provenance-permuted,with provenance neighbours,6160,,,0.4938884557158742
+computation-ready flag (CoRE 2019 v2),1,tabular,all,12020,,,0.758915838988946
+computation-ready flag (CoRE 2019 v2),1,tabular,with provenance neighbours,6160,,,0.7798811944857522
+computation-ready flag (CoRE 2019 v2),1,tabular+similarity,all,12020,,,0.7660056204279017
+computation-ready flag (CoRE 2019 v2),1,tabular+similarity,with provenance neighbours,6160,,,0.7864305561137683
+computation-ready flag (CoRE 2019 v2),1,tabular+provenance,all,12020,,,0.7866744355241998
+computation-ready flag (CoRE 2019 v2),1,tabular+provenance,with provenance neighbours,6160,,,0.8318815696046514
+computation-ready flag (CoRE 2019 v2),1,tabular+provenance-permuted,all,12020,,,0.7566604156271681
+computation-ready flag (CoRE 2019 v2),1,tabular+provenance-permuted,with provenance neighbours,6160,,,0.7762047077421861
+computation-ready flag (CoRE 2019 v2),1,vote:similarity,all,12020,,,0.7188241671410371
+computation-ready flag (CoRE 2019 v2),1,vote:similarity,with provenance neighbours,6160,,,0.7371677987219163
+computation-ready flag (CoRE 2019 v2),1,vote:provenance,all,12020,,,0.6688656296578233
+computation-ready flag (CoRE 2019 v2),1,vote:provenance,with provenance neighbours,6160,,,0.7685494420106374
+computation-ready flag (CoRE 2019 v2),1,vote:provenance-permuted,all,12020,,,0.496145290160874
+computation-ready flag (CoRE 2019 v2),1,vote:provenance-permuted,with provenance neighbours,6160,,,0.4938960652706885
+computation-ready flag (CoRE 2019 v2),2,tabular,all,12020,,,0.7631785899814335
+computation-ready flag (CoRE 2019 v2),2,tabular,with provenance neighbours,6160,,,0.7840576075452487
+computation-ready flag (CoRE 2019 v2),2,tabular+similarity,all,12020,,,0.7643123544824459
+computation-ready flag (CoRE 2019 v2),2,tabular+similarity,with provenance neighbours,6160,,,0.7882506866015567
+computation-ready flag (CoRE 2019 v2),2,tabular+provenance,all,12020,,,0.791180753116762
+computation-ready flag (CoRE 2019 v2),2,tabular+provenance,with provenance neighbours,6160,,,0.8347043393218385
+computation-ready flag (CoRE 2019 v2),2,tabular+provenance-permuted,all,12020,,,0.757603243707702
+computation-ready flag (CoRE 2019 v2),2,tabular+provenance-permuted,with provenance neighbours,6160,,,0.7778190587195049
+computation-ready flag (CoRE 2019 v2),2,vote:similarity,all,12020,,,0.7143111676823802
+computation-ready flag (CoRE 2019 v2),2,vote:similarity,with provenance neighbours,6160,,,0.7346751872245221
+computation-ready flag (CoRE 2019 v2),2,vote:provenance,all,12020,,,0.6744519492890537
+computation-ready flag (CoRE 2019 v2),2,vote:provenance,with provenance neighbours,6160,,,0.7775218573744357
+computation-ready flag (CoRE 2019 v2),2,vote:provenance-permuted,all,12020,,,0.49430004670876015
+computation-ready flag (CoRE 2019 v2),2,vote:provenance-permuted,with provenance neighbours,6160,,,0.4931505432525488
+computation-ready flag (CoRE 2019 v2),3,tabular,all,12020,,,0.7629179133309407
+computation-ready flag (CoRE 2019 v2),3,tabular,with provenance neighbours,6160,,,0.7823735916294897
+computation-ready flag (CoRE 2019 v2),3,tabular+similarity,all,12020,,,0.7679418518850593
+computation-ready flag (CoRE 2019 v2),3,tabular+similarity,with provenance neighbours,6160,,,0.7888894604986402
+computation-ready flag (CoRE 2019 v2),3,tabular+provenance,all,12020,,,0.7893905022613364
+computation-ready flag (CoRE 2019 v2),3,tabular+provenance,with provenance neighbours,6160,,,0.8343094998861247
+computation-ready flag (CoRE 2019 v2),3,tabular+provenance-permuted,all,12020,,,0.7601851698861659
+computation-ready flag (CoRE 2019 v2),3,tabular+provenance-permuted,with provenance neighbours,6160,,,0.7794237637822701
+computation-ready flag (CoRE 2019 v2),3,vote:similarity,all,12020,,,0.717002142474663
+computation-ready flag (CoRE 2019 v2),3,vote:similarity,with provenance neighbours,6160,,,0.7358561686963279
+computation-ready flag (CoRE 2019 v2),3,vote:provenance,all,12020,,,0.6721605025613214
+computation-ready flag (CoRE 2019 v2),3,vote:provenance,with provenance neighbours,6160,,,0.7760412630789223
+computation-ready flag (CoRE 2019 v2),3,vote:provenance-permuted,all,12020,,,0.49298457179484795
+computation-ready flag (CoRE 2019 v2),3,vote:provenance-permuted,with provenance neighbours,6160,,,0.4932319976421098
+computation-ready flag (CoRE 2019 v2),4,tabular,all,12020,,,0.765063071923355
+computation-ready flag (CoRE 2019 v2),4,tabular,with provenance neighbours,6160,,,0.7836299184116393
+computation-ready flag (CoRE 2019 v2),4,tabular+similarity,all,12020,,,0.7659744477053256
+computation-ready flag (CoRE 2019 v2),4,tabular+similarity,with provenance neighbours,6160,,,0.7881726618705035
+computation-ready flag (CoRE 2019 v2),4,tabular+provenance,all,12020,,,0.7892358408252009
+computation-ready flag (CoRE 2019 v2),4,tabular+provenance,with provenance neighbours,6160,,,0.8350420535080316
+computation-ready flag (CoRE 2019 v2),4,tabular+provenance-permuted,all,12020,,,0.7581547492789107
+computation-ready flag (CoRE 2019 v2),4,tabular+provenance-permuted,with provenance neighbours,6160,,,0.7784548852538081
+computation-ready flag (CoRE 2019 v2),4,vote:similarity,all,12020,,,0.7164134113607548
+computation-ready flag (CoRE 2019 v2),4,vote:similarity,with provenance neighbours,6160,,,0.7370686601556744
+computation-ready flag (CoRE 2019 v2),4,vote:provenance,all,12020,,,0.6687783739922089
+computation-ready flag (CoRE 2019 v2),4,vote:provenance,with provenance neighbours,6160,,,0.7743706978551238
+computation-ready flag (CoRE 2019 v2),4,vote:provenance-permuted,all,12020,,,0.4904615802344921
+computation-ready flag (CoRE 2019 v2),4,vote:provenance-permuted,with provenance neighbours,6160,,,0.48703615878247125

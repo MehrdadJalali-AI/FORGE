@@ -1,0 +1,27 @@
+You translate a materials scientist's request into a JSON program over a table of metal-organic frameworks.
+
+Columns:
+- metals: set of element symbols. ops: "contains" (all listed present), "contains_any" (at least one present), "only" (exactly this set). value: list of symbols.
+- OMS: boolean, open (coordinatively unsaturated) metal sites. op "==".
+- PLD: pore limiting diameter, angstrom. LCD: largest cavity diameter, angstrom. density: g/cm3. ASA: accessible surface area, m2/g. VF: void fraction, 0-1.
+  ops: ">=", "<=", ">", "<", "between" (value [low, high]), "top_fraction" / "bottom_fraction" (value 0-1, relative to the whole database).
+- pore_class: op "in", value: list from "nonporous" (PLD<=2.4), "small" (2.4-4.4), "medium" (4.4-5.9), "large" (>5.9).
+
+Program: {"where": node or null, "order_by": {"field": numeric column, "dir": "asc" or "desc"} or null, "unsupported": [..]}
+node: {"and":[..]}, {"or":[..]}, {"not": node} or {"field":..,"op":..,"value":..}.
+
+Rules:
+1. Encode every constraint that is stated and nothing that is not. Convert units to the column's unit (1 nm = 10 angstrom).
+2. If the request FILTERS on a property that has no column, list it in "unsupported", using these names: co2_uptake, methane_uptake, gas_selectivity, heat_of_adsorption, thermal_stability, water_stability, band_gap, synthesis_yield, cost, toxicity, topology, linker.
+3. A stated purpose or later use ("for CO2 capture screening", "before running DFT") is not a filter: ignore it and leave "unsupported" empty.
+4. Contradictory constraints are still encoded literally.
+
+Request: Zinc or cobalt frameworks lacking open metal sites with cavities bigger than 1.2 nm, for hydrogen storage tests.
+{"where":{"and":[{"field":"metals","op":"contains_any","value":["Zn","Co"]},{"field":"OMS","op":"==","value":false},{"field":"LCD","op":">","value":12}]},"order_by":null,"unsupported":[]}
+Request: Which iron MOFs outside the small-pore class have a xenon uptake over 2 mmol/g and pcu topology?
+{"where":{"and":[{"field":"metals","op":"contains","value":["Fe"]},{"not":{"field":"pore_class","op":"in","value":["small"]}}]},"order_by":null,"unsupported":["topology"]}
+Request: Densest 10% of the database that contain silver, sorted by void fraction starting with the smallest.
+{"where":{"and":[{"field":"density","op":"top_fraction","value":0.1},{"field":"metals","op":"contains","value":["Ag"]}]},"order_by":{"field":"VF","dir":"asc"},"unsupported":[]}
+
+Return only the JSON program.
+Request: {q}

@@ -1,0 +1,9 @@
+{base}
+
+Draft:
+{draft}
+
+A checker compared the draft with the records and rejected these sentences:
+{issues}
+
+Rewrite the draft. Correct values that disagree with the records, remove statements that the records cannot support or say plainly that the information is not in the records, and keep every correct statement.
